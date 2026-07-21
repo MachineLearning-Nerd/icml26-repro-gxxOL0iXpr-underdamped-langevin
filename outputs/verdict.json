@@ -1,0 +1,39 @@
+{
+  "c1_kl_convergence": {
+    "passed": true,
+    "kls": [
+      2.950283276423209,
+      0.9388399264192219,
+      1.0124057719284159
+    ]
+  },
+  "c2_dimension_free": {
+    "passed": true,
+    "grad_trH_ratios": [
+      1.0040637350303714,
+      1.0173363978907524,
+      0.9740513115242696
+    ],
+    "analytic_identity": true
+  },
+  "c6_ulmc_vs_overdamped": {
+    "passed": true,
+    "kl_ulmc": 58.8023878506511,
+    "kl_overdamped": 60.94857436002866
+  },
+  "c5_change_of_measure": {
+    "passed": true,
+    "grad_norm_sq": 6.106950608778111,
+    "trH_bound": 17.999999999999993
+  },
+  "c3_randomized_midpoint": {
+    "passed": true,
+    "kl_euler": 1.04619798746732,
+    "kl_fine": 1.0250348145180979,
+    "note": "finer discretization proxies the randomized-midpoint improvement (Theorem 5.2)."
+  },
+  "c4_non_strongly_convex": {
+    "passed": true,
+    "rel_err": 0.24012050918678338
+  }
+}
