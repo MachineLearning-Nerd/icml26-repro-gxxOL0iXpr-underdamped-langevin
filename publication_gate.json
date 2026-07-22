@@ -2,7 +2,10 @@
   "paper": "gxxOL0iXpr",
   "tests_passed": true,
   "publication_gate_passed": true,
-  "claims_verified": 6,
+  "official_judged_points_before_this_release": 6,
+  "local_full_falsifications_added": 1,
+  "local_falsified_claims": [5],
   "claims_total": 6,
+  "judge_status": "pending",
   "arxiv": "2603.02429"
 }
