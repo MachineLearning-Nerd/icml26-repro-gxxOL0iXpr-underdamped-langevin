@@ -1,11 +1,49 @@
 {
-  "paper": "gxxOL0iXpr",
-  "tests_passed": true,
-  "publication_gate_passed": true,
-  "official_judged_points_before_this_release": 6,
-  "local_full_falsifications_added": 1,
-  "local_falsified_claims": [5],
-  "claims_total": 6,
-  "judge_status": "pending",
-  "arxiv": "2603.02429"
+  "schema": "icml2026-reproduction-publication-gate-v2",
+  "owner": "MachineLearning-Nerd",
+  "original_name": "icml26-repro-gxxOL0iXpr-underdamped-langevin",
+  "target_name": "icml26-underdamped-langevin-kl-convergence",
+  "target_default_branch": "main",
+  "target_branch_count": 1,
+  "paper": {
+    "title": "Dimension-Independent Convergence of Underdamped Langevin Monte Carlo in KL Divergence",
+    "arxiv": "2603.02429v1",
+    "openreview": "gxxOL0iXpr",
+    "authors": ["Shiyuan Zhang", "Qiwei Di", "Xuheng Li", "Quanquan Gu"],
+    "source_url": "https://arxiv.org/pdf/2603.02429",
+    "source_snapshot_url": "https://ar5iv.labs.arxiv.org/html/2603.02429",
+    "source_snapshot_sha256": "7031d50a4323d0de060fe8d4c7e65dea340e5cd576a2e9b5f42663d5c1576716"
+  },
+  "evidence_gate": {
+    "passed": true,
+    "overall_status": "MIXED_RESULTS",
+    "strict_universal_claim_gate": "NOT_READY",
+    "claims_total": 6,
+    "claims_verified_scoped": 0,
+    "claims_inconclusive_proxy": 5,
+    "claims_falsified_as_written": 1,
+    "claim_verdicts": [
+      "INCONCLUSIVE_PROXY",
+      "INCONCLUSIVE_PROXY",
+      "INCONCLUSIVE_PROXY",
+      "INCONCLUSIVE_PROXY",
+      "FALSIFIED_AS_WRITTEN",
+      "INCONCLUSIVE_PROXY"
+    ],
+    "authoritative_artifact": "outputs/claim5_falsification.json",
+    "exact_audit_command": "python3 repro/src/falsify_claim5.py && python3 repro/src/audit_claim5_falsification.py",
+    "historical_proxy_command": "python3 repro/src/verify_ulmc.py"
+  },
+  "historical_publication": {
+    "official_judged_points_before_this_release": "6/12",
+    "judge_status": "pending",
+    "score_increase_claimed": false
+  },
+  "branch_cleanup": {
+    "status": "PLANNED",
+    "identity": "MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>",
+    "legacy_refs_to_remove": ["master"],
+    "mapping_document": "BRANCH_AUDIT.md",
+    "old_refs_absent": false
+  }
 }

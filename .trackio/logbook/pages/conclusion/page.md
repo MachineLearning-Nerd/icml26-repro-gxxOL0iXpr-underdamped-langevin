@@ -1,28 +1,19 @@
 # Conclusion
 
-
 ---
 <!-- trackio-cell
 {"type": "markdown", "id": "cell_b04ce2cce588", "created_at": "2026-07-21T15:08:35+00:00", "title": "Executive summary"}
 -->
 ## Executive summary
 
-The original clean-room checks were useful toy diagnostics, but they did not
-fully reproduce all six claims. A source-pinned follow-up audit now gives an
-exact, valid-assumption falsification of Claim 5: both literal Lemma 6.1 bounds
-fail by `d log(s)>0` on an analytic Gaussian family in every dimension.
+The local result is mixed: the historical Gaussian checks are proxy-only for Claims 1–4 and 6, while an exact source-pinned audit falsifies the literal Claim 5 / Lemma 6.1 bounds. The official historical result remains **6/12** and the current judge status is pending.
 
-The prior pages and outputs remain available for provenance. See **Claim 5 —
-literal Lemma 6.1 bounds are false** for the retained 20-case report,
-independent auditor, exact derivation, and the mismatch between the lemma
-statement and the weaker constants actually derived in Appendix E.
+## Scope and cost
 
-## Scope & cost
-
-| | This reproduction | Full replication |
+| | This repository | Full replication |
 |---|---|---|
-| Scope | exact Claim 5 falsification plus prior toy checks | full theorem/experiment suite |
-| Hardware | CPU, Python standard library | same for Claim 5 |
-| Time | <1 second for the Claim 5 audit | same |
-| Cost | $0 | $0 |
-| Outcome | Claim 5 locally falsified; official judge pending | — |
+| Scope | Gaussian diagnostics plus exact Claim 5 audit | all theorem assumptions, schedules, discretizations, and complexity regimes |
+| Hardware | CPU; Claim 5 uses the Python standard library | paper-specific numerical suite and proof audit |
+| Outcome | 1 literal falsification; 5 inconclusive proxies | not established here |
+
+The paper authors are credited in the repository citation and thank-you note. This independent audit is not affiliated with or endorsed by them.
